@@ -716,3 +716,39 @@
        column and stay at a comfortable reading width. */
     .hero { grid-template-columns: 1fr; }
     .hero-left { max-width: 860px; }
+
+    /* "Email Us" opens a small menu of ways to write, because a plain email
+       link does nothing on computers without an email app set up. */
+    .email-choice { position: relative; display: inline-block; }
+    .email-choice > .btn-contact { border: none; cursor: pointer; font-family: inherit; }
+    .email-menu {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5;
+      min-width: 220px;
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+    .email-menu a,
+    .email-menu button {
+      display: block;
+      padding: 0.8rem 1.1rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      color: var(--onyx);
+      text-decoration: none;
+      background: none;
+      border: none;
+      border-top: 1px solid var(--border);
+      text-align: left;
+      cursor: pointer;
+    }
+    .email-menu > :first-child { border-top: none; }
+    .email-menu a:hover,
+    .email-menu button:hover { background: var(--parch); color: var(--amber); }
