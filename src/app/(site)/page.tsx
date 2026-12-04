@@ -38,7 +38,7 @@ type TeamMember = {
 const TEAM: TeamMember[] = [
   {
     name: "Joseph Omondi",
-    role: "Founder",
+    role: "Founder & Lead Consultant",
     photo: "/site/joseph-omondi.jpg",
     bio: [
       "An educator and school systems specialist with a decade of experience working in and with schools. Joseph has served as a classroom teacher, a Dean of Instruction and Learning, and a specialist in learning design and innovation.",
