@@ -38,11 +38,20 @@ type TeamMember = {
 const TEAM: TeamMember[] = [
   {
     name: "Joseph Omondi",
-    role: "Founder",
+    role: "Founder & Lead Consultant",
     photo: "/site/joseph-omondi.jpg",
     bio: [
       "An educator and school systems specialist with a decade of experience working in and with schools. Joseph has served as a classroom teacher, a Dean of Instruction and Learning, and a specialist in learning design and innovation.",
       "As a trainer and coach, he has worked alongside school leaders, middle tier Education Officers, and school clusters to build the capacity to deliver more effectively, implementing programmes and educational projects across the country in the process.",
+    ],
+  },
+  {
+    name: "Simon Peter Omalla",
+    role: "Associate Consultant",
+    photo: "/site/simon-peter-omalla.jpg",
+    bio: [
+      "A Mathematics and Physics educator and school leader with more than a decade of experience across secondary and CBE classrooms, learner welfare and safeguarding, mentorship, and school leadership. Simon is the founder of Ensulo Schools, where he leads the education vision, programme development, and the routines that keep the school running well.",
+      "At Linchpin, he contributes to school diagnostics, systems design, and middle leadership coaching. He holds a BSc in Education (Mathematics and Physics), is completing a Master of Science in Educational Management at Strathmore University, and brings a growing focus on data and AI in education.",
     ],
   },
 ];
@@ -97,29 +106,6 @@ export default function SitePage() {
             <a href="#team" className="hero-scroll">Meet the Team &darr;</a>
           </div>
           <div className="hero-rule"></div>
-        </div>
-        <div className="hero-right">
-          <div style={{ position: "relative" }}>
-            <div className="hero-img-frame">
-              <Image
-                src="/site/joseph-omondi.jpg"
-                alt="Linchpin Education, school systems consultancy in Kenya"
-                fill
-                priority
-                sizes="(max-width: 920px) 100vw, 40vw"
-                style={{ objectFit: "cover", objectPosition: "center top" }}
-              />
-            </div>
-            <div className="hero-img-accent">
-              <svg width="28" height="38" viewBox="0 0 54 72" fill="none">
-                <circle cx="27" cy="19" r="14.5" stroke="#ffffff" strokeWidth="3" />
-                <circle cx="27" cy="19" r="5" fill="rgba(255,255,255,0.6)" />
-                <line x1="27" y1="33.5" x2="27" y2="56" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
-                <path d="M27 56 L14 70" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
-                <path d="M27 56 L40 70" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
-              </svg>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -255,7 +241,7 @@ export default function SitePage() {
         <h2 className="section-heading reveal">Get in Touch</h2>
         <p className="reveal">If you are a school principal or director who is ready to understand your school clearly and build with intention, the most practical first step is a written conversation. Reach out through any of the channels below and we will respond promptly.</p>
         <div className="contact-buttons reveal">
-          <a href="mailto:linchpineducation.ke@gmail.com" className="btn-contact btn-gold">
+          <a href="mailto:info@linchpineducation.com" className="btn-contact btn-gold">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M2 7l10 7 10-7" /></svg>
             Email Us
           </a>
@@ -268,7 +254,7 @@ export default function SitePage() {
             LinkedIn
           </a>
         </div>
-        <p className="contact-email-visible">linchpineducation.ke@gmail.com</p>
+        <p className="contact-email-visible">info@linchpineducation.com</p>
       </section>
 
       {/* FOOTER */}

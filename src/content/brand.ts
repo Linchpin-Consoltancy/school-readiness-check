@@ -13,7 +13,7 @@ export const CONTACT = {
   website: "linchpineducation.com",
   websiteUrl: "https://linchpineducation.com",
 
-  email: "linchpineducation.ke@gmail.com",
+  email: "info@linchpineducation.com",
 
   /** How the number reads on screen. Change freely, it is only a label. */
   whatsappDisplay: "0702 760 471",

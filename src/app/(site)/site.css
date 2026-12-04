@@ -711,3 +711,8 @@
       .nav-cta { display: none; }
       .nav-check { font-size: 0.66rem; padding: 0.58rem 0.9rem; }
     }
+
+    /* The hero is text only. With no photo beside it, the words take one
+       column and stay at a comfortable reading width. */
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { max-width: 860px; }
